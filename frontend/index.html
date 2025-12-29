@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Agent Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-header">
+            <h1>🤖 Kişisel Asistan Agent</h1>
+            <p>Hava durumu, hesaplama ve görev yönetimi için sorabilirsin</p>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message assistant">
+                Merhaba! Size nasıl yardımcı olabilirim?
+            </div>
+        </div>
+        
+        <div class="chat-input">
+            <input 
+                type="text" 
+                id="messageInput" 
+                placeholder="Mesajınızı yazın..."
+                autocomplete="off"
+            >
+            <button id="sendButton">Gönder</button>
+        </div>
+        
+        <div class="examples">
+            <p>Örnek sorular:</p>
+            <button class="example-btn">İstanbul'da hava nasıl?</button>
+            <button class="example-btn">25 * 4 + 10 kaç eder?</button>
+            <button class="example-btn">Market alışverişi yap görevini ekle</button>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
